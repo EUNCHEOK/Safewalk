@@ -1,0 +1,45 @@
+# Gradle
+.gradle/
+build/
+bin/
+*/build/
+*/*/build/
+*/*/*/build/
+
+# Node
+node_modules/
+*/node_modules/
+*/*/node_modules/
+
+# Morpheus
+*/.morpheus/
+*/*/.morpheus/
+
+# IDE
+.idea/
+*.iml
+*.iws
+
+# Local Properties
+local.properties
+*/local.properties
+
+# Logs
+*.log
+logs/
+*/logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary
+*.tmp
+
+# Archives
+*.apk
+*.jar
+*.tgz
+
+# Sensitive Info
+application.properties
